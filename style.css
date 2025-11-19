@@ -1,0 +1,246 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 70px 0 0;
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+header {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    padding: 10px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.navbar-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    height: 40px;
+    margin-right: 10px;
+    border-radius: 5px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.8em;
+}
+
+header nav {
+    line-height: 40px;
+}
+
+header nav a {
+    color: #ecf0f1;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+header nav a:hover {
+    color: #3498db;
+}
+
+.hero {
+    background-color: #3498db;
+    color: white;
+    text-align: center;
+    padding: 100px 0;
+    margin-bottom: 40px;
+}
+
+.hero h2 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+button {
+    background-color: #2c3e50;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #1a242f;
+}
+
+/* SEARCH BAR STYLES */
+.search-container {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+#app-search {
+    width: 100%;
+    max-width: 600px;
+    padding: 15px 20px;
+    border: 2px solid #ccc;
+    border-radius: 30px;
+    font-size: 1.1em;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+#app-search:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 10px rgba(52, 152, 219, 0.5);
+    outline: none;
+}
+/* END SEARCH BAR STYLES */
+
+.downloads-page {
+    padding: 40px 0;
+    text-align: center;
+}
+
+.downloads-page h3 {
+    font-size: 2.5em;
+    margin-bottom: 30px; /* Reduced margin to fit search bar better */
+    color: #2c3e50;
+    border-bottom: 3px solid #3498db;
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+.category-section {
+    text-align: left;
+    margin-bottom: 60px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+}
+
+.category-section h4 {
+    font-size: 1.8em;
+    color: #3498db;
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f4f7f6;
+}
+
+.download-list {
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding-top: 20px;
+}
+
+.download-item {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    flex: 1 1 200px; /* Allows 4-5 items per row on a large screen */
+    max-width: 230px;
+    transition: transform 0.3s;
+    text-align: center;
+}
+
+.download-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.download-item h4 {
+    color: #2c3e50;
+    margin-top: 0;
+    font-size: 1.1em;
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+/* Style for the <a> tag that acts as a button */
+.download-link-button {
+    background-color: #3498db;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9em;
+    font-weight: 600;
+    transition: background-color 0.3s;
+    text-decoration: none; /* Remove underline from the link */
+    display: inline-block; /* Allows padding and width/height */
+    margin-top: 15px;
+}
+
+.download-link-button:hover {
+    background-color: #2980b9;
+}
+
+/* Hide placeholder since all 100 apps are now listed */
+.placeholder-item {
+    display: none; 
+}
+
+.info-section {
+    padding: 40px 0;
+    text-align: center;
+}
+
+.info-section h3 {
+    font-size: 2em;
+    margin-bottom: 40px;
+    color: #2c3e50;
+}
+
+.info-section ul {
+    list-style: none;
+    padding: 0;
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+.info-section li {
+    background-color: white;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-left: 5px solid #3498db;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+footer {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}

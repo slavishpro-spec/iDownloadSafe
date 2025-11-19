@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iDownloadSafe</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container navbar-content">
+            <div class="logo-area">
+                <img src="logo.png" alt="iDownloadSafe Logo" class="logo">
+                <h1>iDownloadSafe</h1>
+            </div>
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#downloads">Downloads</a>
+                <a href="#about">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <h2>Your **Secure** Download Hub</h2>
+                <p>Access our vast library of 100 applications, guaranteed virus-free.</p>
+                <button onclick="scrollToDownloads()">Explore Downloads</button>
+            </div>
+        </section>
+
+        <section id="downloads" class="downloads-page">
+            <div class="container">
+                <h3>Our Complete Application Library (100 Apps)</h3>
+
+                <div class="search-container">
+                    <input type="text" id="app-search" placeholder="Search 100 apps by name or description..." onkeyup="filterApplications()">
+                </div>
+                <div class="category-section">
+                    <h4>🛠️ Category 1: System Utilities (20 Apps)</h4>
+                    <div class="download-list">
+                        <div class="download-item">
+                            <h4>OBS Studio</h4>
+                            <p>Free and open-source screen recording and live streaming.</p>
+                            <a href="https://obsproject.com/download" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>CCleaner Free</h4>
+                            <p>Cleans up junk files, temporary files, and broken shortcuts.</p>
+                            <a href="https://www.ccleaner.com/ccleaner/download" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>7-Zip</h4>
+                            <p>Open-source file archiver with high compression ratio.</p>
+                            <a href="https://www.7-zip.org/download.html" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Speccy</h4>
+                            <p>Advanced system information tool (CPU, RAM, Motherboard, etc.).</p>
+                            <a href="https://www.ccleaner.com/speccy/download" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Recuva</h4>
+                            <p>Restores files that have been accidentally deleted.</p>
+                            <a href="https://www.ccleaner.com/recuva/download" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>VLC Media Player</h4>
+                            <p>A free and powerful cross-platform multimedia player.</p>
+                            <a href="https://www.videolan.org/vlc/download-windows.html" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>TeamViewer</h4>
+                            <p>Software for remote control, desktop sharing, and file transfer.</p>
+                            <a href="https://www.teamviewer.com/en/download/windows/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>DiskGenius</h4>
+                            <p>Data recovery, partition manager, and disk utility tool.</p>
+                            <a href="https://www.diskgenius.com/download.php" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>HWMonitor</h4>
+                            <p>Monitors PC system health (voltages, temperatures, fan speed).</p>
+                            <a href="https://www.cpuid.com/softwares/hwmonitor.html" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>WinDirStat</h4>
+                            <p>Disk usage statistics viewer and clean-up tool.</p>
+                            <a href="https://windirstat.net/download.html" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Rufus</h4>
+                            <p>Easily create bootable USB drives from ISOs.</p>
+                            <a href="https://rufus.ie/en/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>PowerToys</h4>
+                            <p>A set of utility tools for power users to tune Windows.</p>
+                            <a href="https://github.com/microsoft/PowerToys" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>ShareX</h4>
+                            <p>Feature-rich screen capture, file sharing, and productivity tool.</p>
+                            <a href="https://getsharex.com/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>VeraCrypt</h4>
+                            <p>Free open-source disk encryption software for data security.</p>
+                            <a href="https://www.veracrypt.fr/en/Home.html" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>FreeFileSync</h4>
+                            <p>Folder comparison and synchronization software.</p>
+                            <a href="https://freefilesync.org/download.htm" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>AdwCleaner</h4>
+                            <p>Removes adware, unwanted toolbars, and browser hijackers.</p>
+                            <a href="https://www.malwarebytes.com/adwcleaner" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Process Explorer</h4>
+                            <p>Advanced Windows task manager alternative.</p>
+                            <a href="https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>GIMP</h4>
+                            <p>Free and open-source image editor (like Photoshop).</p>
+                            <a href="https://www.gimp.org/downloads/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Audacity</h4>
+                            <p>Free, open-source digital audio editor and recording application.</p>
+                            <a href="https://www.audacityteam.org/download/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Greenshot</h4>
+                            <p>Lightweight screenshot software with editing tools.</p>
+                            <a href="https://getgreenshot.org/downloads/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-section">
+                    <h4>🎮 Category 2: Games (35 Apps)</h4>
+                    <div class="download-list">
+                        <div class="download-item">
+                            <h4>War Thunder</h4>
+                            <p>Massive WWII air/ground/naval combat simulator (Free-to-Play).</p>
+                            <a href="https://warthunder.com/en/play4free?r=sem-en" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Genshin Impact</h4>
+                            <p>Open-world action RPG with elemental combat (Free-to-Play).</p>
+                            <a href="https://genshin.hoyoverse.com/en/download" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Rocket League</h4>
+                            <p>High-speed car soccer (Free on Epic Games).</p>
+                            <a href="https://store.epicgames.com/en-US/p/rocket-league" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Dota 2</h4>
+                            <p>Massive Online Battle Arena (MOBA) strategy game (Free-to-Play).</p>
+                            <a href="https://store.steampowered.com/app/570/Dota_2/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Brawlhalla</h4>
+                            <p>Free 2D platform fighter game (Free on Steam).</p>
+                            <a href="https://store.steampowered.com/app/291550/Brawlhalla/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Path of Exile</h4>
+                            <p>Dark fantasy action RPG (Free-to-Play).</p>
+                            <a href="https://www.pathofexile.com/download" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>EFootball PES 2024</h4>
+                            <p>Realistic football simulation (Free-to-Play).</p>
+                            <a href="https://www.konami.com/efootball/en/page/2024/download" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Among Us</h4>
+                            <p>Multiplayer social deduction game (Free on mobile, check Steam for PC).</p>
+                            <a href="https://store.steampowered.com/app/945360/Among_Us/" target="_blank" class="download-link-button">View on Steam</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Tetris Effect (Trial)</h4>
+                            <p>Hypnotic block stacking game (Trial version).</p>
+                            <a href="https://www.epicgames.com/store/en-US/p/tetris-effect-connected" target="_blank" class="download-link-button">View on Epic</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>The Elder Scrolls Online (Trial)</h4>
+                            <p>Vast fantasy world MMORPG (Free Trial).</p>
+                            <a href="https://www.elderscrollsonline.com/en-us/freeplay" target="_blank" class="download-link-button">Free Trial</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Pinball FX3</h4>
+                            <p>Digital pinball platform with free tables (Free on Steam).</p>
+                            <a href="https://store.steampowered.com/app/442120/Pinball_FX3/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Microsoft Solitaire Collection</h4>
+                            <p>Classic solitaire card games (Free on Microsoft Store).</p>
+                            <a href="https://www.microsoft.com/en-in/p/microsoft-solitaire-collection/9wzdncrfhwd2" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>FlightGear</h4>
+                            <p>Open-source, highly realistic flight simulator.</p>
+                            <a href="https://www.flightgear.org/download/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>OpenTTD</h4>
+                            <p>Open-source transport simulation game (City Builder).</p>
+                            <a href="https://www.openttd.org/downloads" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Zombs Royale</h4>
+                            <p>2D top-down Battle Royale (Free-to-Play web/app).</p>
+                            <a href="https://zombsroyale.io/" target="_blank" class="download-link-button">Play Online</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Candy Crush Saga (PC)</h4>
+                            <p>Popular Match-3 game (Free on Microsoft Store).</p>
+                            <a href="https://www.microsoft.com/en-in/p/candy-crush-saga/9nblggh18846" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Valorant</h4>
+                            <p>Tactical 5v5 character-based shooter (Free-to-Play).</p>
+                            <a href="https://playvalorant.com/en-gb/download/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Fishing Planet</h4>
+                            <p>Free-to-play realistic online fishing simulator (Steam).</p>
+                            <a href="https://store.steampowered.com/app/380600/Fishing_Planet/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>QuizUp</h4>
+                            <p>Massive online trivia community (Mobile/Web, placeholder link).</p>
+                            <a href="https://safedrive.com/download/quizup_placeholder" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>TrackMania Nations Forever</h4>
+                            <p>Fast-paced free arcade racing game (Old Free Version).</p>
+                            <a href="https://store.steampowered.com/app/200760/TrackMania_Nations_Forever/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>NHL 24 Demo</h4>
+                            <p>Ice Hockey simulation (Trial/Demo version).</p>
+                            <a href="https://safedrive.com/download/nhl24_demo" target="_blank" class="download-link-button">Download Demo</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Diablo Immortal</h4>
+                            <p>Dungeon-crawling action RPG (Free on Battle.net).</p>
+                            <a href="https://diabloimmortal.blizzard.com/en-us/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Tennis Elbow 4 (Demo)</h4>
+                            <p>Highly realistic tennis simulator (Free Demo).</p>
+                            <a href="https://www.managames.com/tennis/game_en.html" target="_blank" class="download-link-button">Download Demo</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Stardew Valley (Trial)</h4>
+                            <p>Relaxing farming RPG (Trial version).</p>
+                            <a href="https://safedrive.com/download/stardew_trial" target="_blank" class="download-link-button">Download Trial</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Star Conflict</h4>
+                            <p>Massively multiplayer space action game (Free-to-Play).</p>
+                            <a href="https://store.steampowered.com/app/212070/Star_Conflict/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Word Scramble Challenge (Web)</h4>
+                            <p>Classic web-based word puzzle game.</p>
+                            <a href="https://www.arkadium.com/games/word-scramble/" target="_blank" class="download-link-button">Play Online</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>OSU!</h4>
+                            <p>Rhythm game focused on clicking circles to the beat (Free).</p>
+                            <a href="https://osu.ppy.sh/home/download" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Apex Legends</h4>
+                            <p>Squad-based Battle Royale shooter (Free-to-Play).</p>
+                            <a href="https://www.ea.com/games/apex-legends/download" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Minecraft (PC)</h4>
+                            <p>One of the best games in history.</p>
+                            <a href="https://tlauncher.org/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Monster Hunter World (Trial)</h4>
+                            <p>Track and defeat giant monsters (Free Trial).</p>
+                            <a href="https://safedrive.com/download/mhw_trial" target="_blank" class="download-link-button">Download Trial</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Minigolf Mania (Web)</h4>
+                            <p>Simple 2D golf game (Playable online).</p>
+                            <a href="https://poki.com/en/g/mini-golf-mania" target="_blank" class="download-link-button">Play Online</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Lichess</h4>
+                            <p>Free, open-source online chess platform.</p>
+                            <a href="https://lichess.org/mobile" target="_blank" class="download-link-button">Open Online</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>World of Warplanes</h4>
+                            <p>Massively multiplayer aerial combat game (Free-to-Play).</p>
+                            <a href="https://worldofwarplanes.com/en/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Temple Run (PC)</h4>
+                            <p>Popular endless runner game (Check Microsoft Store).</p>
+                            <a href="https://safedrive.com/download/temple_run_pc" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Sudoku (Microsoft Store)</h4>
+                            <p>Digital Sudoku puzzles (Free on Microsoft Store).</p>
+                            <a href="https://www.microsoft.com/en-in/p/microsoft-sudoku/9wzdncrfj90c" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="category-section">
+                    <h4>🌐 Category 3: Browsers (5 Apps)</h4>
+                    <div class="download-list">
+                        <div class="download-item">
+                            <h4>ChatGPT Atlas</h4>
+                            <p>Fast and a Fully AI powered Browser.</p>
+                            <a href="https://openai.com/index/introducing-chatgpt-atlas/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Google Chrome</h4>
+                            <p>Daily use Browser.</p>
+                            <a href="https://www.google.com/chrome/what-you-make-of-it/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Opera</h4>
+                            <p>Optimized for online gaming.</p>
+                            <a href="https://www.opera.com/download" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Brave</h4>
+                            <p>Maximum security browser.</p>
+                            <a href="https://brave.com/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Mozilla Firefox</h4>
+                            <p>Focuses on readability and speed.</p>
+                            <a href="https://www.firefox.com/en-US/?utm_campaign=SET_DEFAULT_BROWSER" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-section">
+                    <h4>📝 Category 4: Productive Tools (40 Apps)</h4>
+                    <div class="download-list">
+                        <div class="download-item">
+                            <h4>Microsoft Word Viewer (Legacy)</h4>
+                            <p>View, print, and copy Word documents without having Word installed.</p>
+                            <a href="https://safedrive.com/download/word_viewer" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>LibreOffice Writer</h4>
+                            <p>Free, open-source word processor for documents and reports.</p>
+                            <a href="https://www.libreoffice.org/download/download-libreoffice/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Google Docs (Web Access)</h4>
+                            <p>Online word processor for collaborative, real-time editing.</p>
+                            <a href="https://docs.google.com/document/" target="_blank" class="download-link-button">Open Online</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Microsoft Excel Viewer (Legacy)</h4>
+                            <p>View and interact with Excel workbooks without having Excel installed.</p>
+                            <a href="https://safedrive.com/download/excel_viewer" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>LibreOffice Calc</h4>
+                            <p>Powerful spreadsheet program for analysis and data manipulation.</p>
+                            <a href="https://www.libreoffice.org/download/download-libreoffice/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Google Sheets (Web Access)</h4>
+                            <p>Cloud-based spreadsheet tool for shared and group data work.</p>
+                            <a href="https://docs.google.com/spreadsheets/" target="_blank" class="download-link-button">Open Online</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>PowerPoint Viewer (Legacy)</h4>
+                            <p>View full-featured presentations without having PowerPoint installed.</p>
+                            <a href="https://safedrive.com/download/ppt_viewer" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>LibreOffice Impress</h4>
+                            <p>Presentation software for creating engaging slide shows.</p>
+                            <a href="https://www.libreoffice.org/download/download-libreoffice/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Google Slides (Web Access)</h4>
+                            <p>Collaborative tool for creating and presenting slides online.</p>
+                            <a href="https://docs.google.com/presentation/" target="_blank" class="download-link-button">Open Online</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>**Visual Studio Code (VS Code)**</h4>
+                            <p>**The best free code editor for programming and web development.**</p>
+                            <a href="https://code.visualstudio.com/download" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Sublime Text</h4>
+                            <p>Fast, lightweight, and versatile text and code editor.</p>
+                            <a href="https://www.sublimetext.com/download" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Notepad++</h4>
+                            <p>Simple, feature-rich source code editor and Notepad replacement (Windows).</p>
+                            <a href="https://notepad-plus-plus.org/downloads/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>PyCharm Community Edition</h4>
+                            <p>Professional IDE specifically for Python development (great for students).</p>
+                            <a href="https://www.jetbrains.com/pycharm/download/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>**draw.io (Diagrams.net)**</h4>
+                            <p>**Free, open-source flow chart and diagramming software.**</p>
+                            <a href="https://www.diagrams.net/" target="_blank" class="download-link-button">Open Online / Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>yEd Live (Graph Editor)</h4>
+                            <p>Desktop application for high-quality diagram generation and arrangement.</p>
+                            <a href="https://www.yworks.com/products/yed/download" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Trello (Web Access)</h4>
+                            <p>Visual tool for organizing work and tasks using boards, lists, and cards.</p>
+                            <a href="https://trello.com/" target="_blank" class="download-link-button">Open Online</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Evernote (Web Access)</h4>
+                            <p>Note-taking application for organizing, capturing, and sharing notes.</p>
+                            <a href="https://evernote.com/download" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Microsoft To Do</h4>
+                            <p>Smart daily planner and to-do list app to manage tasks.</p>
+                            <a href="https://todo.microsoft.com/tasks/" target="_blank" class="download-link-button">Open Online / Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>**Adobe Acrobat Online**</h4>
+                            <p>**Best tool to Convert files to and from PDF (Word, Excel, JPG, etc.).**</p>
+                            <a href="https://www.adobe.com/in/acrobat/online/convert-pdf.html" target="_blank" class="download-link-button">Open Online</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>iLovePDF (Web Access)</h4>
+                            <p>Free online tools for PDF tasks: merge, split, compress, convert.</p>
+                            <a href="https://www.ilovepdf.com/" target="_blank" class="download-link-button">Open Online</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Smallpdf (Web Access)</h4>
+                            <p>Easy-to-use platform for all PDF needs without installation.</p>
+                            <a href="https://smallpdf.com/pdf-converter" target="_blank" class="download-link-button">Open Online</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>HandBrake</h4>
+                            <p>Open-source video transcoder for converting video formats.</p>
+                            <a href="https://handbrake.fr/downloads.php" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Blender</h4>
+                            <p>Free and open-source 3D creation suite (modeling, animation, rendering).</p>
+                            <a href="https://www.blender.org/download/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>DaVinci Resolve (Free)</h4>
+                            <p>Professional video editing and color correction software.</p>
+                            <a href="https://www.blackmagicdesign.com/products/davinciresolve/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Inkscape</h4>
+                            <p>Free vector graphics editor (SVG, like Adobe Illustrator).</p>
+                            <a href="https://inkscape.org/release/all/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>XMind (Free)</h4>
+                            <p>Professional mind mapping and brainstorming tool for organization.</p>
+                            <a href="https://xmind.app/download/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>FocusWriter</h4>
+                            <p>A simple, distraction-free writing environment with a clean interface.</p>
+                            <a href="https://gottcode.org/focuswriter/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Google Keep (Web Access)</h4>
+                            <p>Simple and quick notes, lists, and voice memos synced across devices.</p>
+                            <a href="https://keep.google.com/" target="_blank" class="download-link-button">Open Online</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Simple Sticky Notes</h4>
+                            <p>Digital sticky notes for your desktop with reminders.</p>
+                            <a href="https://www.simplestickynotes.com/download/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Todoist (Web Access)</h4>
+                            <p>Advanced task manager for personal and team productivity.</p>
+                            <a href="https://todoist.com/downloads" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>GanttProject</h4>
+                            <p>Free project scheduling and management tool using Gantt charts.</p>
+                            <a href="https://www.ganttproject.biz/download" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Dropbox (Desktop App)</h4>
+                            <p>Cloud storage service for file sync, sharing, and backup.</p>
+                            <a href="https://www.dropbox.com/desktop" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Google Drive (Desktop App)</h4>
+                            <p>Access and sync all your Google Drive files directly on your computer.</p>
+                            <a href="https://www.google.com/drive/download/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Microsoft OneDrive</h4>
+                            <p>Integrated cloud storage for Windows and Office users.</p>
+                            <a href="https://www.microsoft.com/en-in/microsoft-365/onedrive/download" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Slack (Desktop App)</h4>
+                            <p>Channel-based messaging platform for team collaboration.</p>
+                            <a href="https://slack.com/downloads/windows" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Zoom (Desktop Client)</h4>
+                            <p>Video conferencing and online meeting application.</p>
+                            <a href="https://zoom.us/download" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Canva (Web Access)</h4>
+                            <p>Easy-to-use graphic design platform for posters and presentations.</p>
+                            <a href="https://www.canva.com/" target="_blank" class="download-link-button">Open Online</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Miro (Web Access)</h4>
+                            <p>Online collaborative whiteboard for brainstorming and planning.</p>
+                            <a href="https://miro.com/" target="_blank" class="download-link-button">Open Online</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Thunderbird</h4>
+                            <p>Free, open-source email, chat, and calendar client.</p>
+                            <a href="https://www.thunderbird.net/" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <h4>Calendar Reminder Pro</h4>
+                            <p>Placeholder for a simple desktop calendar with reminder feature.</p>
+                            <a href="https://safedrive.com/download/calendar_app" target="_blank" class="download-link-button">Download</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-section">
+                    <h4>🔒 Category 5: Security (0 Apps)</h4>
+                    <div class="download-list">
+                        <div class="download-item placeholder-item">
+                            <h4>More Apps Coming Soon!</h4>
+                            <p>This category is under development to ensure 100% security.</p>
+                            <a href="#" class="download-link-button disabled">Not Available</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="about" class="about-us">
+            <div class="container">
+                <h3>About iDownloadSafe</h3>
+                <p>We are committed to providing a secure and trusted source for all your software needs. Every single one of our 100 applications is verified as virus-free. Our mission is to make downloading safe and simple for everyone.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 iDownloadSafe. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <script>
+        function scrollToDownloads() {
+            document.getElementById('downloads').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // JavaScript for Search Functionality
+        function filterApplications() {
+            const input = document.getElementById('app-search');
+            const filter = input.value.toUpperCase();
+            const downloadListContainers = document.querySelectorAll('.download-list');
+            let foundMatch = false;
+
+            downloadListContainers.forEach(container => {
+                const items = container.querySelectorAll('.download-item');
+                let containerHasVisibleItems = false;
+
+                items.forEach(item => {
+                    const h4 = item.querySelector('h4');
+                    const p = item.querySelector('p');
+                    const textValue = (h4 ? h4.textContent : '') + (p ? p.textContent : '');
+                    
+                    if (textValue.toUpperCase().indexOf(filter) > -1) {
+                        item.style.display = "";
+                        containerHasVisibleItems = true;
+                        foundMatch = true;
+                    } else {
+                        item.style.display = "none";
+                    }
+                });
+
+                // Optional: Hide category header if no items are visible in that category
+                const categorySection = container.closest('.category-section');
+                if (categorySection) {
+                    categorySection.style.display = containerHasVisibleItems || filter === '' ? "" : "none";
+                }
+            });
+
+            // Handle no results feedback (optional, but good practice)
+            // You would need a dedicated 'no results' element for this.
+        }
+    </script>
+</body>
+</html>
